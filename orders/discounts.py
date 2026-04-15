@@ -21,7 +21,7 @@ DISCOUNT_RATES: dict[str, float] = {
 
 def resolve_tier(total_spent: float) -> str:
     for tier, threshold in TIER_THRESHOLDS:
-        if total_spent >= threshold:
+        if total_spent > threshold:
             return tier
     return "unknown"
 
